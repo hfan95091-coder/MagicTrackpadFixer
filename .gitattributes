@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.bat -text
+*.ps1 text eol=crlf
+*.inf -text
+*.png binary
+*.ico binary
+*.exe binary
+*.zip binary
+*.sys binary
+*.dll binary
+*.cat binary

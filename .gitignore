@@ -1,0 +1,20 @@
+# Local runtime state (never commit personal config / logs)
+/config.json
+/config.json.bak
+/config.json.tmp
+/logs/
+__pycache__/
+*.py[cod]
+
+# Build intermediates; the release exe in dist/ is kept on purpose
+/build/
+/dist/*_test.exe
+*.spec
+
+# Extracted third-party driver payload (install.ps1 extracts it from the zip)
+/_driver/x/
+/_driver/install.log
+
+# Dev scratch screenshots (shots/ may contain personal device names/addresses)
+/*.png
+/shots/
